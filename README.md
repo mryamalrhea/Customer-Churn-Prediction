@@ -26,7 +26,7 @@ Metrics are for the churn class (1), at the default threshold of 0.5.
 | Model | Recall | Precision | F1 | ROC-AUC |
 |---|---|---|---|---|
 | Logistic Regression | 0.55 | 0.65 | 0.59 | 0.85 |
-| Logistic Regression (`class_weight='balanced'`) | 0.81 | 0.52 | 0.63 | (fill in) |
+| Logistic Regression (`class_weight='balanced'`) | 0.81 | 0.52 | 0.63 |0.85 |
 | Random Forest (balanced) | 0.62 | 0.57 | 0.59 | 0.83 |
 | XGBoost | 0.55 | 0.68 | 0.60 | 0.85 |
 
@@ -55,10 +55,7 @@ The default threshold of 0.5 is not optimal for this problem. Lowering it catche
 
 ## Key Insights
 
-From the EDA (churn rate inside each category):
-- Month-to-month contracts: 42.7% churn, vs 11.3% (one year) and 2.8% (two years).
-- Fiber optic customers: 41.9% churn, vs 19.0% for DSL and 7.4% with no internet.
-- Electronic check payers: 45.3% churn, vs 15 to 19% for other payment methods.
+
 
 From the Logistic Regression coefficients (associations, not proven causes):
 - **Tenure** is the strongest protective factor: the longer the customer has been subscribed, the lower the churn risk. New customers are the riskiest.
